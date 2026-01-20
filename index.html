@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>class</title>
+    <style>
+       :root{
+        --bg-body: linear-gradient(to right, rgb(83,28,83),rgb(255, 255, 255));
+        --elem-bg1:rgba(112,0,173,0.7);
+       }
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            background: var(--bg-body);
+        }
+        header{
+            background-color: rgba(112,0,173,0.7);
+            width: 100%;
+            height: 80px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            box-shadow: 3px 4px 6px rgb(63, 63, 63);
+        }
+        header nav{
+            width: 60%;
+            display: flex;
+            justify-content: space-between;
+            color: white;
+        }
+        header nav a:link{
+            color:white;
+            font-size: 12px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .header-links{
+            color: white;
+        } 
+        header nav a:hover{
+            background: var(--bg-body);
+            color: rgb(249, 204, 255);
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 8px 12px;
+            height: 30px;
+        }
+        nav a:active{
+            color: pink;
+            text-decoration: underline;
+        }
+        section.hero-box{
+            background-color: var(--elem-bg1);
+            width: 100vw;
+            height: 100vh;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+<div id="logo">logo
+    </div>
+    <nav>
+       <a href="#"> <span class="header-link">Home</span></a>
+        <a href="#"><span class="header-link">About Us</span></a>
+       <a href="#"> <span class="header-link">Testimonials</span></a>
+        <a href="#"><span class="header-link">Contacts Us</span></a>
+       <a href="#"> <span class="header-link">Trainings</span></a>
+        <a href="#"><span class="header-link">F.A.Q</span></a>
+    </nav>
+    </header>
+    <section class="hero-box"></section>
+</body>
+</html>
